@@ -1,0 +1,25 @@
+{
+  "compileOnSave": false,
+  "compilerOptions": {
+    "rootDir": ".",
+    "sourceMap": true,
+    "declaration": false,
+    "moduleResolution": "node",
+    "emitDecoratorMetadata": true,
+    "experimentalDecorators": true,
+    "importHelpers": true,
+    "target": "es2015",
+    "module": "esnext",
+    "lib": ["es2020", "dom"],
+    "skipLibCheck": true,
+    "skipDefaultLibCheck": true,
+    "baseUrl": ".",
+    "paths": {
+      "@nestjs-microservice-nx-monorepo-grpc/proto-types": [
+        "proto-types/src/index.ts"
+      ],
+      "@nestjs-microservice-nx-monorepo-grpc/proto": ["proto/src/index.ts"]
+    }
+  },
+  "exclude": ["node_modules", "tmp"]
+}

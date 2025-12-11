@@ -1,0 +1,19 @@
+{
+  "name": "proto",
+  "$schema": "../node_modules/nx/schemas/project-schema.json",
+  "sourceRoot": "proto/src",
+  "projectType": "library",
+  "tags": [],
+  "targets": {
+    "build": {
+      "executor": "@nx/js:tsc",
+      "outputs": ["{options.outputPath}"],
+      "options": {
+        "outputPath": "dist/proto",
+        "main": "proto/src/index.ts",
+        "tsConfig": "proto/tsconfig.lib.json",
+        "assets": ["proto/*.md"]
+      }
+    }
+  }
+}
